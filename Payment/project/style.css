@@ -1,0 +1,245 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.card {
+  border-radius: 15px;
+  border: none;
+}
+
+.card-title {
+  color: #333;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background-color: #D4A373;
+  border: none;
+  padding: 12px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #c49366;
+  transform: translateY(-2px);
+}
+
+.form-check-input:checked {
+  background-color: #D4A373;
+  border-color: #D4A373;
+}
+
+.invalid-feedback {
+  display: none;
+  color: #dc3545;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.booking-details {
+  font-size: 0.95rem;
+}
+
+.total-amount {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #D4A373;
+  margin-bottom: 0;
+}
+
+a {
+  color: #D4A373;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #c49366;
+}
+
+/* Payment Section Styles */
+.payment-section {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.payment-label {
+  color: #00bcd4;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.payment-options {
+  display: flex;
+  gap: 15px;
+}
+
+.payment-btn {
+  padding: 10px 20px;
+  border: 2px solid #dee2e6;
+  background-color: white;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 120px;
+  height: 60px;
+}
+
+.payment-btn:hover {
+  border-color: #D4A373;
+  background-color: #fff;
+}
+
+.btn-check:checked + .payment-btn {
+  border-color: #D4A373;
+  background-color: #fff;
+}
+
+.payment-logo {
+  max-height: 40px;
+  max-width: 100px;
+  object-fit: contain;
+}
+
+/* Payment Gateway Pages Styles */
+.payment-gateway-logo {
+  height: 50px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+}
+
+.payment-info-box {
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+.payment-form .form-control {
+  border: 2px solid #dee2e6;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+}
+
+.payment-form .form-control:focus {
+  border-color: #D4A373;
+  box-shadow: 0 0 0 0.25rem rgba(212, 163, 115, 0.25);
+}
+
+.btn-outline-secondary {
+  border-color: #dee2e6;
+  color: #6c757d;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #f8f9fa;
+  border-color: #D4A373;
+  color: #D4A373;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+  
+  .card {
+    margin: 0 10px;
+  }
+
+  .payment-options {
+    flex-direction: column;
+  }
+
+  .payment-btn {
+    width: 100%;
+  }
+}
+/* Form validation styles */
+.was-validated .form-control:invalid {
+  border-color: #dc3545;
+  padding-right: calc(1.5em + 0.75rem);
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%23dc3545' viewBox='0 0 12 12'%3e%3ccircle cx='6' cy='6' r='4.5'/%3e%3cpath stroke-linejoin='round' d='M5.8 3.6h.4L6 6.5z'/%3e%3ccircle cx='6' cy='8.2' r='.6' fill='%23dc3545' stroke='none'/%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right calc(0.375em + 0.1875rem) center;
+  background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
+}
+
+.was-validated .form-control:valid {
+  border-color: #28a745;
+  padding-right: calc(1.5em + 0.75rem);
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8' viewBox='0 0 8 8'%3e%3cpath fill='%2328a745' d='M2.3 6.73L.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1z'/%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right calc(0.375em + 0.1875rem) center;
+  background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
+}
+
+.invalid-feedback {
+  display: none;
+  width: 100%;
+  margin-top: 0.25rem;
+  font-size: 0.875em;
+  color: #dc3545;
+}
+
+.was-validated .form-control:invalid ~ .invalid-feedback {
+  display: block;
+}
+/* Cancel booking form styles */
+.cancel-booking {
+  background-color: #f8f9fa;
+  border-radius: 0 0 0.375rem 0.375rem;
+}
+
+.cancel-booking h5 {
+  color: #dc3545;
+  font-size: 1rem;
+}
+
+.cancel-form .form-control {
+  border-radius: 0.375rem;
+  padding: 0.5rem 1rem;
+}
+
+.cancel-form .btn-danger {
+  border-radius: 0.375rem;
+  padding: 0.5rem;
+}
+input[type="date"] {
+  position: relative;
+}
+
+/* Make the calendar dropdown wider (optional) */
+input[type="date"]::-webkit-datetime-edit {
+  padding: 0.5rem;
+}
+
+/* Style for unavailable dates in the calendar */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  background: transparent;
+  cursor: pointer;
+}
+
+/* Highlight past dates in red */
+input[type="date"]::-webkit-datetime-edit-fields-wrapper {
+  background: white;
+}
+
+input[type="date"]:invalid {
+  border-color: #dc3545;
+}
+
+/* This targets the calendar popup (works in Chrome/Edge) */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  display: none; /* We'll handle this with JavaScript */
+}

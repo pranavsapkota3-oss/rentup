@@ -1,0 +1,1080 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title> RentUp - Real Estate Free Website Template</title>
+
+  <link rel="stylesheet" type="text/css" href="css/ vendor.css">
+
+  <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+
+
+  <!-- Link Bootstrap's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Fonts ================================================== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- script ================================================== -->
+  <script src="js/modernizr.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbar-example2" tabindex="0">
+<!-- Centered Toast for Add Property Access -->
+<div class="position-fixed top-50 start-50 translate-middle p-3" style="z-index: 1060">
+  <div id="loginToast" class="toast align-items-center text-white bg-danger border-0 shadow-lg" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="d-flex">
+      <div class="toast-body" id="loginToastBody">Please log in as a landlord to add a property.</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+    </div>
+  </div>
+</div>
+
+ <!-- nav bar start -->
+ <header class="site-header fixed-top ">
+  <nav class="navbar navbar-expand-lg py-3">
+    <div class="container d-flex justify-content-between align-items-center">
+      <!-- Logo -->
+      <a class="navbar-brand" href="./index.html"><img src="images/logo.png" alt="image"></a>
+
+
+      <!-- Nav items -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+      data-bs-target="#offcanvasNavbar2" aria-controls="offcanvasNavbar2" aria-label="Toggle navigation"><ion-icon
+        name="menu-outline" style="font-size: 30px;"></ion-icon></button>
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar2"
+      aria-labelledby="offcanvasNavbar2Label">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavbar2Label">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+          aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-center rounded-pill bg-white align-items-center mx-lg-5 px-lg-5">
+          <li class="nav-item">
+                <a class="nav-link me-md-4" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link me-md-4" href="index.html#apartment">Apartments</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link me-md-4" href="index.html#residence">Properties</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link me-md-4" href="HelpCenter/project/helpcenter.html">Help center</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link me-md-4" href="index.html#contact-us">Contact Us</a>
+              </li>
+          <li class="nav-item dropdown ">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" role="button" aria-expanded="false">
+              <span class="link-text">Pages</span>
+            </a>
+            
+            <ul class="dropdown-menu dropdown-menu-light">
+                  <li><a href="about.html" class="dropdown-item">About </a>
+                  </li>
+                  <li><a href="properties.html" class="dropdown-item">Properties </a></li>
+                  <li><a href="contact.html" class="dropdown-item">Contact </a></li>
+                  <li><a href="reviews.html" class="dropdown-item">Review </a></li>
+                  <li><a href="agents.html" class="dropdown-item">Agents </a>
+                  </li>
+                  <li><a href="faqs.html" class="dropdown-item">FAQs </a>
+                  </li>
+                  <li><a href="bug-report/index.html" class="dropdown-item">Report Bug </a>
+                  </li>
+                </ul>
+                  <li><a href="about.html" class="dropdown-item">About </a>
+                  </li>
+                  <li><a href="properties.html" class="dropdown-item">Properties </a></li>
+                  <li><a href="contact.html" class="dropdown-item">Contact </a></li>
+                  <li><a href="reviews.html" class="dropdown-item">Review </a></li>
+                  <li><a href="agents.html" class="dropdown-item">Agents </a>
+                  </li>
+                  <li><a href="faqs.html" class="dropdown-item">FAQs </a>
+                  </li>
+                  <li><a href="bug-report/bug-report-form.php" class="dropdown-item">Report Bug </a>
+                  </li>
+                </ul>
+          </li></ul>
+    
+      
+
+
+     <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+
+              <!-- Add Property Button -->
+              <a href="#" id="addPropertyBtn" class="btn btn-success btn-sm rounded-pill px-3">Add Property +</a>
+
+              <!-- User Profile Section -->
+              <div class="d-flex align-items-center gap-2">
+                <img src="images/user-avatar.png" alt="User Avatar" class="rounded-circle"
+                  style="width: 40px; height: 40px;">
+                <span class="fw-semibold text-dark"><span id="username">User</span></span>
+                <a href="#" id="logoutBtn" class="btn btn-danger btn-sm rounded-pill">Logout</a>
+              </div>
+
+            </div>
+    </div>
+  </nav>
+</header>
+<section id="page-billboard" style="background-image: url(images/pattern.png);">
+  <div id="about" class="container py-5">
+    <div class="page-billboard-container">
+      <h1 class=" text-capitalize  lh-1 mb-3">Properties</h1>
+      <span class="item"><a href="index.html" class="text-primary">Home</a></span> &nbsp; / &nbsp; <span
+        class="item">Properties</span>
+    </div>
+  </div>
+</section>
+<!-- Search Bar -->
+<section class="py-2" id="search-bar">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <form id="keywordSearchForm" class="input-group rounded-5">
+          <input type="text" id="searchInput" class="form-control rounded-start-pill" placeholder="Search properties (e.g., 2BHK in Bhaisipati)">
+          <button class="btn btn-primary rounded-end-pill px-4" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="py-2">
+  <div class="container">
+    <main class="main-content">
+      <div class="row py-4">
+  <div class="col-lg-12">
+    <div class="card shadow-sm p-3 border rounded-4 bg-white">
+      <div class="row g-3 align-items-end">
+
+        <!-- Listing Status -->
+        <div class="col-md-2">
+          <label class="form-label">Listing Status</label>
+          <select class="form-select" id="statusFilter">
+            <option value="">All</option>
+            <option value="Rent">Rent</option>
+            <option value="Buy">Buy</option>
+            <option value="Sold">Sold</option>
+          </select>
+        </div>
+
+        <!-- Property Type -->
+        <div class="col-md-2">
+          <label class="form-label">Property Type</label>
+          <select class="form-select" id="typeFilter" multiple>
+            <option value="Apartments">Apartments</option>
+            <option value="Houses">Houses</option>
+            <option value="Villa">Villa</option>
+            <option value="Office">Office</option>
+            <option value="Bungalow">Bungalow</option>
+          </select>
+        </div>
+
+        <!-- Bedrooms -->
+        <div class="col-md-2">
+          <label class="form-label">Bedrooms</label>
+          <select class="form-select" id="bedroomsFilter">
+            <option value="0">Any</option>
+            <option value="1">1+</option>
+            <option value="2">2+</option>
+            <option value="3">3+</option>
+            <option value="4">4+</option>
+            <option value="5">5+</option>
+          </select>
+        </div>
+
+        <!-- Bathrooms -->
+        <div class="col-md-2">
+          <label class="form-label">Bathrooms</label>
+          <select class="form-select" id="bathroomsFilter">
+            <option value="0">Any</option>
+            <option value="1">1+</option>
+            <option value="2">2+</option>
+            <option value="3">3+</option>
+            <option value="4">4+</option>
+            <option value="5">5+</option>
+          </select>
+        </div>
+
+        <!-- Price Range -->
+        <div class="col-md-2">
+          <label class="form-label">Price ($)</label>
+          <div class="d-flex gap-1">
+            <input type="number" id="minPrice" class="form-control form-control-sm" placeholder="Min" value="0">
+            <input type="number" id="maxPrice" class="form-control form-control-sm" placeholder="Max" value="100000">
+          </div>
+        </div>
+
+        <!-- Apply Button -->
+        <div class="col-md-2 text-end">
+          <button id="applyFiltersBtn" class="btn btn-success w-100">Apply Filters</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+      <div class="row g-5 my-5">
+       <div class="col-md-4 mb-5 product-item" data-property-id="<?= $property['property_id'] ?>">
+    <div class="card h-100">
+        <a href="property-single.html">
+            <div class="img-container">
+                <img src="images/item1.png" class="card-img-top magnify-image" alt="property">
+                <div class="magnifier"></div>
+            </div>              
+        </a>
+        <div class="card-body">
+            <a href="property-single.html">
+                <h5 class="card-title">Aliva Priva Jalvin</h5>
+            </a>
+            <p class="card-text">1087 Pin Oak Drive, Clinton, USA</p>
+            <div class="card-text">
+                <ul class="d-flex flex-wrap">
+                    <li class="residence-list"> <img src="images/bed.png" alt="image"> 4 bed</li>
+                    <li class="residence-list"> <img src="images/bath.png" alt="image"> 2 bath</li>
+                    <li class="residence-list"> <img src="images/square.png" alt="image"> 1203 Sqft.</li>
+                </ul>
+                <hr>
+                <div class="d-flex justify-content-between align-items-center">
+                    <p class="mb-0">For Rent</p>
+                    <p class="mb-0">Price: $30,000 / mo</p>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer bg-transparent">
+            <a href="property-single.html?id=1" class="btn btn-primary rounded-pill w-100">
+                Book Now
+            </a>
+        </div>
+    </div>
+</div>
+        
+      <div class="col-md-4 mb-5 product-item" data-property-id="<?= $property['property_id'] ?>">
+    <div class="card h-100">
+        <a href="property-single.html">
+            <div class="img-container">
+                <img src="images/item1.png" class="card-img-top magnify-image" alt="property">
+                <div class="magnifier"></div>
+            </div>              
+        </a>
+        <div class="card-body">
+            <a href="property-single.html">
+                <h5 class="card-title">Aliva Priva Jalvin</h5>
+            </a>
+            <p class="card-text">1087 Pin Oak Drive, Clinton, USA</p>
+            <div class="card-text">
+                <ul class="d-flex flex-wrap">
+                    <li class="residence-list"> <img src="images/bed.png" alt="image"> 4 bed</li>
+                    <li class="residence-list"> <img src="images/bath.png" alt="image"> 2 bath</li>
+                    <li class="residence-list"> <img src="images/square.png" alt="image"> 1203 Sqft.</li>
+                </ul>
+                <hr>
+                <div class="d-flex justify-content-between align-items-center">
+                    <p class="mb-0">For Rent</p>
+                    <p class="mb-0">Price: $30,000 / mo</p>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer bg-transparent">
+            <a href="property-single.html?id=1" class="btn btn-primary rounded-pill w-100">
+                Book Now
+            </a>
+        </div>
+    </div>
+</div>
+        <div class="col-md-4 mb-5 product-item" data-property-id="<?= $property['property_id'] ?>">
+          <div class="card h-100 ">
+            <a href="property-single.html">
+              <div class="img-container">
+                <img src="images/item3.png" class="card-img-top magnify-image" alt="property">
+                <div class="magnifier"></div>
+              </div>              
+            </a>
+            <div class="card-body p-0">
+              <a href="property-single.html">
+                <h5 class="card-title mt-4">Aliva Priva Jalvin</h5>
+              </a>
+              <p class="card-text">1087 Pin Oak Drive, Clinton, USA</p>
+
+              <div class="card-text">
+                <ul class="d-flex">
+                  <li class="residence-list"> <img src="images/bed.png" alt="image"> 4 bed</li>
+                  <li class="residence-list"> <img src="images/bath.png" alt="image"> 2 bath</li>
+                  <li class="residence-list"> <img src="images/square.png" alt="image"> 1203 Sqft.</li>
+                </ul>
+
+                <hr>
+
+                <div class="d-flex justify-content-between">
+                  <p class="text-white">For Rent</p>
+                  <p class="text-white">Price: $90,000 / mo</p>
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-5 product-item" data-property-id="<?= $property['property_id'] ?>">
+    <div class="card h-100">
+        <a href="property-single.html">
+            <div class="img-container">
+                <img src="images/item1.png" class="card-img-top magnify-image" alt="property">
+                <div class="magnifier"></div>
+            </div>              
+        </a>
+        <div class="card-body">
+            <a href="property-single.html">
+                <h5 class="card-title">Aliva Priva Jalvin</h5>
+            </a>
+            <p class="card-text">1087 Pin Oak Drive, Clinton, USA</p>
+            <div class="card-text">
+                <ul class="d-flex flex-wrap">
+                    <li class="residence-list"> <img src="images/bed.png" alt="image"> 4 bed</li>
+                    <li class="residence-list"> <img src="images/bath.png" alt="image"> 2 bath</li>
+                    <li class="residence-list"> <img src="images/square.png" alt="image"> 1203 Sqft.</li>
+                </ul>
+                <hr>
+                <div class="d-flex justify-content-between align-items-center">
+                    <p class="mb-0">For Rent</p>
+                    <p class="mb-0">Price: $30,000 / mo</p>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer bg-transparent">
+            <a href="property-single.html?id=1" class="btn btn-primary rounded-pill w-100">
+                Book Now
+            </a>
+        </div>
+    </div>
+</div>
+        <div class="col-md-4 mb-5 product-item" data-property-id="<?= $property['property_id'] ?>">
+    <div class="card h-100">
+        <a href="property-single.html">
+            <div class="img-container">
+                <img src="images/item1.png" class="card-img-top magnify-image" alt="property">
+                <div class="magnifier"></div>
+            </div>              
+        </a>
+        <div class="card-body">
+            <a href="property-single.html">
+                <h5 class="card-title">Aliva Priva Jalvin</h5>
+            </a>
+            <p class="card-text">1087 Pin Oak Drive, Clinton, USA</p>
+            <div class="card-text">
+                <ul class="d-flex flex-wrap">
+                    <li class="residence-list"> <img src="images/bed.png" alt="image"> 4 bed</li>
+                    <li class="residence-list"> <img src="images/bath.png" alt="image"> 2 bath</li>
+                    <li class="residence-list"> <img src="images/square.png" alt="image"> 1203 Sqft.</li>
+                </ul>
+                <hr>
+                <div class="d-flex justify-content-between align-items-center">
+                    <p class="mb-0">For Rent</p>
+                    <p class="mb-0">Price: $30,000 / mo</p>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer bg-transparent">
+            <a href="property-single.html?id=1" class="btn btn-primary rounded-pill w-100">
+                Book Now
+            </a>
+        </div>
+    </div>
+</div>
+       <div class="col-md-4 mb-5 product-item" data-property-id="<?= $property['property_id'] ?>">
+    <div class="card h-100">
+        <a href="property-single.html">
+            <div class="img-container">
+                <img src="images/item1.png" class="card-img-top magnify-image" alt="property">
+                <div class="magnifier"></div>
+            </div>              
+        </a>
+        <div class="card-body">
+            <a href="property-single.html">
+                <h5 class="card-title">Aliva Priva Jalvin</h5>
+            </a>
+            <p class="card-text">1087 Pin Oak Drive, Clinton, USA</p>
+            <div class="card-text">
+                <ul class="d-flex flex-wrap">
+                    <li class="residence-list"> <img src="images/bed.png" alt="image"> 4 bed</li>
+                    <li class="residence-list"> <img src="images/bath.png" alt="image"> 2 bath</li>
+                    <li class="residence-list"> <img src="images/square.png" alt="image"> 1203 Sqft.</li>
+                </ul>
+                <hr>
+                <div class="d-flex justify-content-between align-items-center">
+                    <p class="mb-0">For Rent</p>
+                    <p class="mb-0">Price: $30,000 / mo</p>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer bg-transparent">
+            <a href="property-single.html?id=1" class="btn btn-primary rounded-pill w-100">
+                Book Now
+            </a>
+        </div>
+    </div>
+</div>
+        <div class="col-md-4 mb-5 product-item" data-property-id="<?= $property['property_id'] ?>">
+    <div class="card h-100">
+        <a href="property-single.html">
+            <div class="img-container">
+                <img src="images/item1.png" class="card-img-top magnify-image" alt="property">
+                <div class="magnifier"></div>
+            </div>              
+        </a>
+        <div class="card-body">
+            <a href="property-single.html">
+                <h5 class="card-title">Aliva Priva Jalvin</h5>
+            </a>
+            <p class="card-text">1087 Pin Oak Drive, Clinton, USA</p>
+            <div class="card-text">
+                <ul class="d-flex flex-wrap">
+                    <li class="residence-list"> <img src="images/bed.png" alt="image"> 4 bed</li>
+                    <li class="residence-list"> <img src="images/bath.png" alt="image"> 2 bath</li>
+                    <li class="residence-list"> <img src="images/square.png" alt="image"> 1203 Sqft.</li>
+                </ul>
+                <hr>
+                <div class="d-flex justify-content-between align-items-center">
+                    <p class="mb-0">For Rent</p>
+                    <p class="mb-0">Price: $30,000 / mo</p>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer bg-transparent">
+            <a href="property-single.html?id=1" class="btn btn-primary rounded-pill w-100">
+                Book Now
+            </a>
+        </div>
+    </div>
+</div>
+        <div class="col-md-4 mb-5 product-item" data-property-id="<?= $property['property_id'] ?>">
+    <div class="card h-100">
+        <a href="property-single.html">
+            <div class="img-container">
+                <img src="images/item1.png" class="card-img-top magnify-image" alt="property">
+                <div class="magnifier"></div>
+            </div>              
+        </a>
+        <div class="card-body">
+            <a href="property-single.html">
+                <h5 class="card-title">Aliva Priva Jalvin</h5>
+            </a>
+            <p class="card-text">1087 Pin Oak Drive, Clinton, USA</p>
+            <div class="card-text">
+                <ul class="d-flex flex-wrap">
+                    <li class="residence-list"> <img src="images/bed.png" alt="image"> 4 bed</li>
+                    <li class="residence-list"> <img src="images/bath.png" alt="image"> 2 bath</li>
+                    <li class="residence-list"> <img src="images/square.png" alt="image"> 1203 Sqft.</li>
+                </ul>
+                <hr>
+                <div class="d-flex justify-content-between align-items-center">
+                    <p class="mb-0">For Rent</p>
+                    <p class="mb-0">Price: $30,000 / mo</p>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer bg-transparent">
+            <a href="property-single.html?id=1" class="btn btn-primary rounded-pill w-100">
+                Book Now
+            </a>
+        </div>
+    </div>
+</div>
+        <div class="col-md-4 mb-5 product-item" data-property-id="<?= $property['property_id'] ?>">
+    <div class="card h-100">
+        <a href="property-single.html">
+            <div class="img-container">
+                <img src="images/item1.png" class="card-img-top magnify-image" alt="property">
+                <div class="magnifier"></div>
+            </div>              
+        </a>
+        <div class="card-body">
+            <a href="property-single.html">
+                <h5 class="card-title">Aliva Priva Jalvin</h5>
+            </a>
+            <p class="card-text">1087 Pin Oak Drive, Clinton, USA</p>
+            <div class="card-text">
+                <ul class="d-flex flex-wrap">
+                    <li class="residence-list"> <img src="images/bed.png" alt="image"> 4 bed</li>
+                    <li class="residence-list"> <img src="images/bath.png" alt="image"> 2 bath</li>
+                    <li class="residence-list"> <img src="images/square.png" alt="image"> 1203 Sqft.</li>
+                </ul>
+                <hr>
+                <div class="d-flex justify-content-between align-items-center">
+                    <p class="mb-0">For Rent</p>
+                    <p class="mb-0">Price: $30,000 / mo</p>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer bg-transparent">
+            <a href="property-single.html?id=1" class="btn btn-primary rounded-pill w-100">
+                Book Now
+            </a>
+        </div>
+    </div>
+</div>
+
+      <nav aria-label="Page navigation" class="d-flex justify-content-center pt-4 my-5">
+        <ul class="pagination">
+          <li class="page-item">
+            <a class="page-link" href="#" aria-label="Previous">
+              <iconify-icon icon="solar:arrow-left-linear" class="pagination-arrow"></iconify-icon>
+            </a>
+          </li>
+          <li class="page-item active" aria-current="page"><a class="page-link" href="#">1</a>
+          </li>
+          <li class="page-item"><a class="page-link" href="#">2</a></li>
+          <li class="page-item"><a class="page-link" href="#">3</a></li>
+          <li class="page-item"><a class="page-link" href="#">4</a></li>
+          <li class="page-item"><a class="page-link" href="#">5</a></li>
+          <li class="page-item">
+            <a class="page-link" href="#" aria-label="Next">
+              <iconify-icon icon="solar:arrow-right-linear" class="pagination-arrow"></iconify-icon> </a>
+          </li>
+        </ul>
+      </nav>
+    </main>
+  </div>
+</div>
+
+
+  <!-- Lets contact-us  -->
+  <section class="py-5" id="contact-us">
+    <div class="container">
+      <div class="row align-items-center">
+  
+        <!-- Left: Text + Form -->
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <h5 class="fw-bold">Do You Have Any Question?</h5>
+          <h5 class="fw-bold">Get Help From Us</h5>
+  
+          <div class="d-flex align-items-center gap-3 my-3">
+            <div class="d-flex align-items-center gap-2">
+              <i class="bi bi-check-circle"></i>
+              <small class="fw-semibold">Chat live with our support team</small>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+              <i class="bi bi-check-circle"></i>
+              <small class="fw-semibold">Browse our FAQ</small>
+            </div>
+          </div>
+  
+          <form class="d-flex align-items-center gap-3 mt-4">
+            <div class="input-group rounded-pill bg-primary overflow-hidden shadow-sm" style="max-width: 350px;">
+              <span class="input-group-text bg-primary border-0">
+                <i class="bi bi-envelope text-white"></i>
+              </span>
+              <input type="email" class="form-control bg-primary border-0 text-white" placeholder="Enter your email address...">
+            </div>
+
+            <a href="#" class="btn btn-primary rounded-pill px-4">Submit</a>
+          </form>
+        </div>
+  
+       <!-- Interactive Google Map -->
+<div class="col-lg-6 text-center text-lg-end">
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d906778.5731543257!2d83.83550629505596!3d28.38004029629043!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3995936df2dc9fb3%3A0xc1b1a7f6a587c1b2!2sNepal!5e0!3m2!1sen!2snp!4v1711809038429!5m2!1sen!2snp"
+    width="100%"
+    height="510px"
+    style="border:0; border-radius: 1rem;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</div>
+
+  
+      </div>
+    </div>
+  </section>
+  
+  <!-- Footer Start -->
+<section id="footer">
+  <div class="container footer-container py-5">
+    <footer class="row row-cols-1 row-cols-sm-2 row-cols-md-5">
+
+      <!-- Logo & Description -->
+      <div class="col-md-4 mb-4">
+        <h3><img src="images/logo-footer.png" alt="RentHub Logo" class="mb-3"></h3>
+        <p>Neque, vestibulum sed varius magna et at. Eu, adipiscing morbi augue.</p>
+        <div class="mt-3">
+          <i class="bi bi-facebook pe-3"></i>
+          <i class="bi bi-instagram pe-3"></i>
+          <i class="bi bi-twitter pe-3"></i>
+          <i class="bi bi-youtube pe-3"></i>
+        </div>
+      </div>
+
+      <!-- Project Links -->
+      <div class="col-md-2 mb-4">
+        <h5>Project</h5>
+        <ul class="nav flex-column">
+          <li class="nav-item mb-2"><a href="#" class="footer-link">Houses</a></li>
+          <li class="nav-item mb-2"><a href="#" class="footer-link">Rooms</a></li>
+          <li class="nav-item mb-2"><a href="#" class="footer-link">Flats</a></li>
+          <li class="nav-item mb-2"><a href="#" class="footer-link">Appartments</a></li>
+        </ul>
+      </div>
+
+      <!-- Company Links -->
+      <div class="col-md-2 mb-4">
+        <h5>Company</h5>
+        <ul class="nav flex-column">
+          <li class="nav-item mb-2"><a href="#" class="footer-link">How we work?</a></li>
+          <li class="nav-item mb-2"><a href="#" class="footer-link">Capital</a></li>
+          <li class="nav-item mb-2"><a href="#" class="footer-link">Security</a></li>
+        </ul>
+      </div>
+
+      <!-- Movement Links -->
+      <div class="col-md-2 mb-4">
+        <h5>Movement</h5>
+        <ul class="nav flex-column">
+          <li class="nav-item mb-2"><a href="#" class="footer-link">Movement</a></li>
+          <li class="nav-item mb-2"><a href="#" class="footer-link">Support us</a></li>
+          <li class="nav-item mb-2"><a href="#" class="footer-link">Pricing</a></li>
+        </ul>
+      </div>
+
+      <!-- Help Links -->
+      <div class="col-md-2 mb-4">
+        <h5>Help</h5>
+        <ul class="nav flex-column">
+          <li class="nav-item mb-2"><a href="#" class="footer-link">Privacy</a></li>
+          <li class="nav-item mb-2"><a href="#" class="footer-link">Condition</a></li>
+          <li class="nav-item mb-2"><a href="#" class="footer-link">Blog</a></li>
+          <li class="nav-item mb-2"><a href="#" class="footer-link">FAQs</a></li>
+        </ul>
+      </div>
+
+    </footer>
+  </div>
+
+  <!-- Bottom Footer -->
+  <div class="container">
+    <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 mt-4 border-top">
+      <div class="col-md-8 d-flex align-items-center">
+        <p class="mb-0 text-white">© 2025 AgileTech, Inc. All rights reserved.</p>
+      </div>
+      <div class="col-md-4 d-flex align-items-center justify-content-end">
+        <p class="mb-0 text-white">HTML template by: <a href="" class="text-white text-decoration-underline" target="_blank">AgileTech</a></p>
+      </div>
+    </footer>
+  </div>
+</section>
+<script> 
+// [DEVELOPED BY DIKSHYA]
+ // Keyword search filter
+  document.getElementById("keywordSearchForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    const keyword = document.getElementById("searchInput").value.toLowerCase();
+    document.querySelectorAll(".product-item").forEach(card => {
+      const text = card.innerText.toLowerCase();
+      card.style.display = text.includes(keyword) ? "block" : "none";
+    });
+  });
+document.addEventListener('DOMContentLoaded', function () {
+    const zoom = 2;
+    const images = document.querySelectorAll('.magnify-image');
+
+    images.forEach((img) => {
+        const magnifier = img.parentElement.querySelector('.magnifier');
+
+        img.addEventListener('load', () => {
+            magnifier.style.backgroundImage = `url('${img.src}')`;
+            magnifier.style.backgroundSize = `${img.width * zoom}px ${img.height * zoom}px`;
+        });
+
+        // fallback if images are already loaded
+        magnifier.style.backgroundImage = `url('${img.src}')`;
+        magnifier.style.backgroundSize = `${img.width * zoom}px ${img.height * zoom}px`;
+
+        img.addEventListener('mousemove', (e) => {
+            magnifier.style.display = 'block';
+            const rect = img.getBoundingClientRect();
+            const x = e.pageX - rect.left - window.scrollX;
+            const y = e.pageY - rect.top - window.scrollY;
+
+            magnifier.style.left = `${x - magnifier.offsetWidth / 2}px`;
+            magnifier.style.top = `${y - magnifier.offsetHeight / 2}px`;
+
+            magnifier.style.backgroundPosition = `-${x * zoom - magnifier.offsetWidth / 2}px -${y * zoom - magnifier.offsetHeight / 2}px`;
+        });
+
+        img.addEventListener('mouseout', () => {
+            magnifier.style.display = 'none';
+        });
+    });
+});
+</script>
+<!-- Add this script section right before the closing <!-- Centered Toast Container -->
+<div class="position-fixed top-50 start-50 translate-middle p-3" style="z-index: 1055">
+  <div id="logoutToast" class="toast align-items-center text-white bg-success border-0 shadow-lg" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="d-flex">
+      <div class="toast-body" id="logoutToastBody">Logging out...</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+    </div>
+  </div>
+</div>
+</body>
+<script>
+document.getElementById('applyFiltersBtn').addEventListener('click', function () {
+  const status = document.getElementById('statusFilter').value.toLowerCase();
+  const types = Array.from(document.getElementById('typeFilter').selectedOptions).map(opt => opt.value.toLowerCase());
+  const minBeds = parseInt(document.getElementById('bedroomsFilter').value);
+  const minBaths = parseInt(document.getElementById('bathroomsFilter').value);
+  const minPrice = parseFloat(document.getElementById('minPrice').value) || 0;
+  const maxPrice = parseFloat(document.getElementById('maxPrice').value) || 100000;
+
+  document.querySelectorAll('.product-item').forEach(card => {
+    const text = card.innerText.toLowerCase();
+    const price = extractPrice(text);
+    const beds = extractNumber(text, 'bed');
+    const baths = extractNumber(text, 'bath');
+
+    const matchStatus = !status || text.includes(status);
+    const matchType = types.length === 0 || types.some(type => text.includes(type));
+    const matchBeds = beds >= minBeds;
+    const matchBaths = baths >= minBaths;
+    const matchPrice = price >= minPrice && price <= maxPrice;
+
+    const show = matchStatus && matchType && matchBeds && matchBaths && matchPrice;
+    card.style.display = show ? 'block' : 'none';
+  });
+
+  function extractPrice(text) {
+    const match = text.match(/\$([\d,]+)/);
+    return match ? parseInt(match[1].replace(/,/g, '')) : 0;
+  }
+
+  function extractNumber(text, label) {
+    const match = text.match(new RegExp('(\\d+)\\s+' + label));
+    return match ? parseInt(match[1]) : 0;
+  }
+});
+</script>
+
+<script>
+  
+document.addEventListener('DOMContentLoaded', function() {
+    // Load properties and render them
+    fetchProperties();
+    
+    // Initialize image magnifiers
+    initImageMagnifiers();
+    
+    // Setup search functionality
+    setupSearch();
+    
+    // Setup book buttons
+    setupBookButtons();
+});
+
+// Fetch and display properties
+function fetchProperties() {
+    fetch('get_properties.php')
+    .then(response => response.json())
+    .then(properties => {
+        const container = document.querySelector('.row.g-5.my-5');
+        if (!container) return;
+        
+        container.innerHTML = '';
+        
+        properties.forEach(property => {
+            const isBooked = property.is_booked == 1;
+            const col = document.createElement('div');
+            col.className = 'col-md-4 mb-5 product-item';
+            
+            col.innerHTML = `
+                <div class="card h-100">
+                    ${isBooked ? '<span class="position-absolute top-0 end-0 translate-middle-y badge rounded-pill bg-danger">Booked</span>' : ''}
+                    
+                    <a href="property-single.html?id=${property.property_id}">
+                        <div class="img-container">
+                            <img src="${property.main_image || 'images/placeholder.jpg'}" 
+                                class="card-img-top magnify-image" 
+                                alt="${property.name}">
+                            <div class="magnifier"></div>
+                        </div>
+                    </a>
+                    
+                    <div class="card-body">
+                        <a href="property-single.html?id=${property.property_id}">
+                            <h5 class="card-title">${property.name || 'Property'}</h5>
+                        </a>
+                        <p class="card-text text-muted mb-3">
+                            <i class="fas fa-map-marker-alt"></i> ${property.location || 'Location not specified'}
+                        </p>
+                        
+                        <div class="d-flex flex-wrap mb-3">
+                            <span class="me-3"><i class="fas fa-bed"></i> ${property.bedrooms || 0} bed</span>
+                            <span class="me-3"><i class="fas fa-bath"></i> ${property.bathrooms || 0} bath</span>
+                            <span><i class="fas fa-ruler-combined"></i> ${property.sqft || 0} sqft</span>
+                        </div>
+                        
+                        <hr class="my-2">
+                        
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="badge ${property.type === 'Rent' ? 'bg-primary' : 'bg-success'}">
+                                ${property.type === 'Rent' ? 'For Rent' : 'For Sale'}
+                            </span>
+                            <span class="fw-bold">
+                                ${property.type === 'Rent' ? '$' + property.price.replace(/^\$/, '').replace(/\/mo$/i, '') + '/mo' : '$' + property.price.replace(/^\$/, '')}
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <div class="card-footer bg-transparent border-top-0">
+                        ${isBooked ? `
+                        <div class="cancel-booking-section">
+                            <button class="btn btn-outline-danger w-100 mb-2" 
+                                    onclick="showCancelForm(${property.property_id})">
+                                Cancel Booking
+                            </button>
+                            <div id="cancelForm-${property.property_id}" class="cancel-form d-none">
+                                <form onsubmit="return handleCancelBooking(event, ${property.property_id})">
+                                    <div class="mb-3">
+                                        <input type="email" name="email" class="form-control" 
+                                            placeholder="Your booking email" required>
+                                    </div>
+                                    <div class="text-center mb-3 small text-muted">OR</div>
+                                    <div class="mb-3">
+                                        <input type="tel" name="phone" class="form-control" 
+                                            placeholder="Your booking phone" required>
+                                    </div>
+                                    <button type="submit" class="btn btn-danger w-100">
+                                        Confirm Cancellation
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                        ` : `
+                        <a href="property-single.html?id=${property.property_id}" 
+                            class="btn btn-primary w-100 book-btn">
+                            Book Now
+                        </a>
+                        `}
+                    </div>
+                </div>
+            `;
+            
+            container.appendChild(col);
+        });
+    })
+    .catch(error => {
+        console.error('Error loading properties:', error);
+        showAlert('danger', 'Failed to load properties. Please try again later.');
+    });
+}
+
+// Image magnifier functionality
+function initImageMagnifiers() {
+    const zoom = 2;
+    const images = document.querySelectorAll('.magnify-image');
+
+    images.forEach((img) => {
+        const magnifier = img.parentElement.querySelector('.magnifier');
+        if (!magnifier) return;
+
+        // Set background image
+        const setBackground = () => {
+            magnifier.style.backgroundImage = `url('${img.src}')`;
+            magnifier.style.backgroundSize = `${img.width * zoom}px ${img.height * zoom}px`;
+        };
+
+        // If image is already loaded
+        if (img.complete) {
+            setBackground();
+        } else {
+            img.addEventListener('load', setBackground);
+        }
+
+        // Mouse move handler
+        img.addEventListener('mousemove', (e) => {
+            magnifier.style.display = 'block';
+            const rect = img.getBoundingClientRect();
+            const x = e.pageX - rect.left - window.scrollX;
+            const y = e.pageY - rect.top - window.scrollY;
+
+            magnifier.style.left = `${x - magnifier.offsetWidth / 2}px`;
+            magnifier.style.top = `${y - magnifier.offsetHeight / 2}px`;
+
+            magnifier.style.backgroundPosition = `-${x * zoom - magnifier.offsetWidth / 2}px -${y * zoom - magnifier.offsetHeight / 2}px`;
+        });
+
+        img.addEventListener('mouseout', () => {
+            magnifier.style.display = 'none';
+        });
+    });
+}
+
+// Search functionality
+function setupSearch() {
+    const searchForm = document.getElementById("keywordSearchForm");
+    if (!searchForm) return;
+    
+    searchForm.addEventListener("submit", function(e) {
+        e.preventDefault();
+        const keyword = document.getElementById("searchInput").value.toLowerCase();
+        document.querySelectorAll(".product-item").forEach(card => {
+            const text = card.innerText.toLowerCase();
+            card.style.display = text.includes(keyword) ? "block" : "none";
+        });
+    });
+}
+
+// Book buttons functionality
+function setupBookButtons() {
+    document.querySelectorAll('.book-btn').forEach(btn => {
+        btn.addEventListener('click', function(e) {
+            e.preventDefault();
+            const propertyId = this.closest('.card').querySelector('a').href.split('id=')[1];
+            window.open(`property-single.html?id=${propertyId}`, '_blank');
+        });
+    });
+}
+
+// Cancel booking functions
+function showCancelForm(propertyId) {
+    const form = document.getElementById(`cancelForm-${propertyId}`);
+    if (form) {
+        form.classList.toggle('d-none');
+    }
+}
+
+async function handleCancelBooking(event, propertyId) {
+    event.preventDefault();
+    
+    const form = event.target;
+    const formData = new FormData(form);
+    const email = formData.get('email').trim();
+    const phone = formData.get('phone').trim();
+
+    // Validate inputs
+    if (!email && !phone) {
+        showAlert('danger', 'Please provide either email or phone number');
+        return false;
+    }
+
+    // Create payload
+    const payload = {
+        property_id: propertyId,
+        email: email,
+        phone: phone
+    };
+
+    try {
+        // Show loading state
+        const submitBtn = form.querySelector('button[type="submit"]');
+        if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span> Processing...';
+        }
+
+        // Send POST request
+        const response = await fetch('cancel_booking.php', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(payload)
+        });
+        
+        if (!response.ok) {
+            throw new Error('Network response was not ok');
+        }
+        
+        const result = await response.json();
+        
+        if (result.success) {
+            showAlert('success', 'Booking cancelled successfully!');
+            // Refresh the page after 2 seconds
+            setTimeout(() => window.location.reload(), 2000);
+        } else {
+            throw new Error(result.message || 'Failed to cancel booking');
+        }
+    } catch (error) {
+        console.error('Error:', error);
+        showAlert('danger', error.message);
+        // Reset button
+        const submitBtn = form.querySelector('button[type="submit"]');
+        if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = 'Confirm Cancellation';
+        }
+    }
+    
+    return false;
+}
+
+// Alert system
+function showAlert(type, message) {
+    let alertContainer = document.getElementById('alert-container');
+    
+    if (!alertContainer) {
+        alertContainer = document.createElement('div');
+        alertContainer.id = 'alert-container';
+        alertContainer.className = 'position-fixed top-0 end-0 p-3';
+        alertContainer.style.zIndex = '9999';
+        document.body.appendChild(alertContainer);
+    }
+    
+    const alert = document.createElement('div');
+    alert.className = `alert alert-${type} alert-dismissible fade show`;
+    alert.innerHTML = `
+        ${message}
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    `;
+    
+    alertContainer.appendChild(alert);
+    
+    // Auto-dismiss after 5 seconds
+    setTimeout(() => {
+        alert.classList.remove('show');
+        setTimeout(() => alert.remove(), 150);
+    }, 5000);
+}
+
+
+</script>
+  <script src="js/jquery-1.11.0.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+    crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
+     <script src="LogSign/project/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/iconify-icon@1.0.7/dist/iconify-icon.min.js"></script>
+
+    
+<!-- Centered Toast Container -->
+<div class="position-fixed top-50 start-50 translate-middle p-3" style="z-index: 1055">
+  <div id="logoutToast" class="toast align-items-center text-white bg-success border-0 shadow-lg" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="d-flex">
+      <div class="toast-body" id="logoutToastBody">Logging out...</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+    </div>
+  </div>
+</div>
+</body>
+
+
+</html>
